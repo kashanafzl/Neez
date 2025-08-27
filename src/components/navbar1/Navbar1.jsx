@@ -28,9 +28,7 @@ export default function Navbar1() {
         {/* Hide icons when sidebar open */}
         {!isOpen && (
           <div className="navbar-icons">
-            <a href="https://web.facebook.com/NishatLinen?_rdc=1&_rdr#"><FaFacebookF className="facebook" /></a>
-            <a href="https://www.instagram.com/nishatlinen/"><FaInstagram className="instagram" /></a>
-            <a href="https://www.youtube.com/c/NishatLinenofficial"><FaYoutube className="youtube" /></a>
+
           </div>
         )}
 
@@ -40,15 +38,7 @@ export default function Navbar1() {
         </div>
 
         {/* Hide icons when sidebar open */}
-        {!isOpen && (
-          <div className="navbar-icons-2">
-            <FaSearch />
-            <FaUser />
-            <FaHeart />
-            <FaCar />
-            <FaShoppingCart />
-          </div>
-        )}
+
 
         {/* Toggle button always visible */}
         <div className="menu-toggle" onClick={() => setIsOpen(!isOpen)}>

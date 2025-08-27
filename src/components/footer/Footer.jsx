@@ -19,8 +19,20 @@ export default function Footer() {
       <footer className="footer-container">
         
 
+
         {/* Main Footer */}
         <div className="footer-main">
+
+                    <div className="footer-section information">
+  <div className="footericon">
+              <a href="https://web.facebook.com/NishatLinen?_rdc=1&_rdr#"><FaFacebookF className="facebook" /></a>
+              <a href="https://www.instagram.com/nishatlinen/"><FaInstagram className="instagram" /></a>
+              <a href="https://www.youtube.com/c/NishatLinenofficial"><FaYoutube className="youtube" /></a>
+
+</div>
+          </div>
+
+          
           <div className="footer-section contact-us">
             <h4>Contact Us</h4>
             <p><HiOutlineLocationMarker /> Hayatabad</p>
@@ -34,6 +46,7 @@ export default function Footer() {
             <p>About Us</p>
             <p>Privacy Policy</p>
           </div>
+
 
           
         </div>

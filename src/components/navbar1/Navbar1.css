@@ -51,10 +51,15 @@ body {
   color: #f5d93c;                
 }
 
+.navbar-img{
+  display: flex;
+  justify-content: center;
+  margin: auto;
+}
 
 .navbar-img img {
-  height: 9vh;
-  max-height: 50px;
+  height: 20vh;
+  max-height: 200px;
   object-fit: contain;
 }
 
@@ -65,7 +70,7 @@ body {
   list-style: none;
   justify-content: center;
   gap: 30px;
-  padding-right: 100px;
+  padding-right: 50px;
 }
 .Navbar-flex li {
   font-size: 15px;
